@@ -1,7 +1,7 @@
 <!-- instruction-subtraction-20261109 -->
-> Technical reference and historical context. Current global and project `CLAUDE.md` files govern. Older planning, delegation, review and testing checklists here are historical, not a required agent workflow; consult relevant technical details as needed.
+> Technical reference and historical context. Current global and project `AGENTS.md` files govern. Older planning, delegation, review and testing checklists here are historical, not a required agent workflow; consult relevant technical details as needed.
 
-# CLAUDE.md
+# AGENTS.md
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
@@ -99,7 +99,7 @@ Table `metric_samples` (schema v4), composite PK `(hostname, timestamp)`, plus i
 
 ## Git workflow
 
-Strict for every repo in the `reclusive-raven` org. The canonical text is in the meta-folder's `CLAUDE.md`, one level up in a local checkout.
+Strict for every repo in the `reclusive-raven` org. The canonical text is in the meta-folder's `AGENTS.md`, one level up in a local checkout.
 
 - **`main` stays linear.** Commit straight to it, or land a branch by rebasing it onto `main` and running `git merge --ff-only`. On GitHub, **Rebase and merge** is the only button.
 - **Titles start with a lower-case letter**, imperative, one short line, with no `feat:`-style prefix. A body is optional: a blank line, then a few plain sentences wrapped at 72 columns.
